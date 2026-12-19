@@ -16,8 +16,8 @@ body {
     z-index: 1000;
     height: 44px;
     width: 100%;
-    background-color: rgb(245, 245, 247);
-    border-bottom: 1px solid rgba(158, 156, 156, 0.08);
+    background-color: #ffffff;
+    border-bottom: 2px solid rgba(158, 156, 156, 0.08);
     transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
@@ -110,14 +110,14 @@ body {
 
 @media (max-width: 768px) {
     .navbar {
-        height: 44px;
+        height: 50px;
     }
 
     .nav {
         justify-content: space-between;
         gap: 0;
         padding: 0 18px;
-        height: 44px;
+        height: 50px;
     }
 
     .nav-links {
@@ -125,15 +125,15 @@ body {
     }
 
     .logo img {
-        height: 16px;
+        height: 18px;
     }
 
     .icon img {
-        height: 16px;
+        height: 18px;
     }
 
     .nav-right {
-        gap: 18px;
+        gap: 20px;
     }
 
     .menu-toggle {
@@ -150,9 +150,9 @@ body {
 
     .menu-toggle span {
         width: 16px;
-        height: 1.5px;
+        height: 2px;
         background-color: #1d1d1f;
-        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1) 0s;
+        transition: transform 0.3s ease 0s;
         transform-origin: center;
         display: block;
     }
@@ -163,11 +163,11 @@ body {
     }
 
     #menu-toggle:checked ~ .navbar .menu-toggle span:first-child {
-        transform: translateY(2.75px) rotate(45deg);
+        transform: translateY(3px) rotate(45deg);
     }
 
     #menu-toggle:checked ~ .navbar .menu-toggle span:last-child {
-        transform: translateY(-2.75px) rotate(-45deg);
+        transform: translateY(-3px) rotate(-45deg);
     }
 
     #menu-toggle:checked ~ .navbar .logo,
@@ -193,7 +193,7 @@ body {
         padding: 56px 48px 40px;
         transform: translateY(-100%);
         pointer-events: none;
-        transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+        transition: transform 0.45s ease;
     }
 
     #menu-toggle:checked ~ .mobile-menu {
@@ -215,7 +215,7 @@ body {
         text-decoration: none;
         opacity: 0;
         transform: translateY(-16px);
-        transition: opacity 0.25s ease, transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        transition: opacity 0.25s ease, transform 0.3s ease;
     }
 
     #menu-toggle:checked ~ .mobile-menu .mobile-menu-links a {
@@ -234,4 +234,134 @@ body {
     #menu-toggle:checked ~ .mobile-menu .mobile-menu-links a:nth-child(9)  { transition-delay: 0.48s; }
     #menu-toggle:checked ~ .mobile-menu .mobile-menu-links a:nth-child(10) { transition-delay: 0.53s; }
     #menu-toggle:checked ~ .mobile-menu .mobile-menu-links a:nth-child(11) { transition-delay: 0.58s; }
+}
+
+.gifts {
+    background-color: #f5f5f7;
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.gift-icon {
+    width: 370px;
+    height: auto;
+    max-width: 100%;
+    margin-bottom: -2px;
+}
+
+.gift-tittle {
+    font-size: 50px;
+    font-weight: 640;
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+    color: #1d1d1f;
+    margin-bottom: 10px;
+}
+
+.gift-description {
+    font-size: 24px;
+    font-weight: 450;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    color: #1d1d1f;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 980px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.btn-primary {
+    background-color: #0071e3;
+    font-weight: 450;
+    color: #ffffff;
+}
+
+.btn1 {
+    background-color: #f5f5f7;
+    font-weight: 450;
+    color: #0071e3;
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 980px;
+    border: 1px solid #0071e3;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.btn1:hover {
+    background-color: #0071e3;
+    color: #ffffff;
+}
+
+.iphone-icon {
+    width: 470px;
+    height: auto;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+.iphone {
+    background-color: #f5f5f7;
+    padding: 40px 20px 1px 20px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.cta-group {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .gifts,
+    .iphone {
+        padding: 40px 20px;
+    }
+
+    .gift-icon {
+        width: 200px;
+    }
+
+    .gift-tittle {
+        font-size: 32px;
+    }
+
+    .gift-description {
+        font-size: 19px;
+    }
+
+    .btn,
+    .btn1 {
+        font-size: 15px;
+        padding: 10px 18px;
+    }
+
+    .cta-group {
+        gap: 12px;
+    }
+
+    .iphone-icon {
+        width: 300px;
+    }
 }

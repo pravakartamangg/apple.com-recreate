@@ -252,14 +252,15 @@ body {
 }
 
 .gift-icon {
-    width: 370px;
+    width: 310px;
     height: auto;
     max-width: 100%;
     margin-bottom: -2px;
+    display: block;
 }
 
 .gift-tittle {
-    font-size: 50px;
+    font-size: 45px;
     font-weight: 640;
     line-height: 1.05;
     letter-spacing: -0.035em;
@@ -268,45 +269,88 @@ body {
 }
 
 .gift-description {
-    font-size: 24px;
+    font-size: 23px;
     font-weight: 450;
     line-height: 1.2;
     letter-spacing: -0.03em;
     color: #1d1d1f;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
 }
 
-.btn {
-    display: inline-block;
+.btn-gifts {
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 12px 24px;
+    padding: 10px 24px;
     border-radius: 980px;
     text-decoration: none;
-    font-size: 17px;
-}
-
-.btn-primary {
+    font-size: 15px;
+    font-weight: 500;
     background-color: #0071e3;
-    font-weight: 450;
     color: #ffffff;
 }
 
-.btn1 {
+.btn-gifts:hover {
+    background-color: #0077ed;
+}
+
+.iphone {
     background-color: #f5f5f7;
+    padding: 40px 20px 0 20px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.iphone-tittle {
+    font-size: 50px;
+    font-weight: 640;
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+    color: #1d1d1f;
+    margin-bottom: 10px;
+}
+
+.iphone-description {
+    font-size: 23px;
     font-weight: 450;
-    color: #0071e3;
-    display: inline-block;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    color: #1d1d1f;
+    margin-bottom: 13px;
+}
+
+.btn-iphone {
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     padding: 12px 24px;
     border-radius: 980px;
-    border: 1px solid #0071e3;
     text-decoration: none;
     font-size: 17px;
+    font-weight: 500;
+    background-color: #0071e3;
+    color: #ffffff;
 }
 
-.btn1:hover {
+.btn-iphone:hover {
+    background-color: #0077ed;
+}
+
+.btn-iphone1 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 980px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    background-color: transparent;
+    color: #0071e3;
+    border: 1px solid #0071e3;
+}
+
+.btn-iphone1:hover {
     background-color: #0071e3;
     color: #ffffff;
 }
@@ -315,14 +359,79 @@ body {
     width: 470px;
     height: auto;
     max-width: 100%;
-    margin-bottom: 20px;
+    margin-top: -20px;
+    margin-bottom: 0;
+    display: block;
 }
 
-.iphone {
+.airpods {
     background-color: #f5f5f7;
-    padding: 40px 20px 1px 20px;
+    padding: 40px 20px 0 20px;
     text-align: center;
     margin-bottom: 12px;
+}
+
+.airpods-tittle {
+    font-size: 50px;
+    font-weight: 640;
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+    color: #1d1d1f;
+    margin-bottom: 10px;
+}
+
+.airpods-description {
+    font-size: 23px;
+    font-weight: 450;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    color: #1d1d1f;
+    margin-bottom: 13px;
+}
+
+.btn-airpods {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 980px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    background-color: #0071e3;
+    color: #ffffff;
+}
+
+.btn-airpods:hover {
+    background-color: #0077ed;
+}
+
+.btn-airpods1 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 980px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    background-color: transparent;
+    color: #0071e3;
+    border: 1px solid #0071e3;
+}
+
+.btn-airpods1:hover {
+    background-color: #0071e3;
+    color: #ffffff;
+}
+
+.airpods-icon {
+    width: 600px;
+    height: auto;
+    max-width: 100%;
+    margin-top: -25px;
+    margin-bottom: 0;
+    display: block;
 }
 
 .cta-group {
@@ -330,29 +439,59 @@ body {
     gap: 16px;
     justify-content: center;
     align-items: center;
-    margin-bottom: 10px;
+    margin-bottom: 0;
+}
+
+.btn-gifts,
+.btn-iphone,
+.btn-iphone1,
+.btn-airpods,
+.btn-airpods1 {
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-gifts:hover,
+.btn-iphone:hover,
+.btn-airpods:hover {
+    background-color: #0077ed;
+    color: #ffffff;
+}
+
+.btn-iphone1:hover,
+.btn-airpods1:hover {
+    background-color: #0071e3;
+    color: #ffffff;
 }
 
 @media (max-width: 768px) {
     .gifts,
-    .iphone {
-        padding: 40px 20px;
+    .iphone,
+    .airpods {
+        padding: 40px 20px 0 20px;
     }
 
     .gift-icon {
         width: 200px;
     }
 
-    .gift-tittle {
+    .gift-tittle,
+    .iphone-tittle,
+    .airpods-tittle {
         font-size: 32px;
     }
 
-    .gift-description {
+    .gift-description,
+    .iphone-description,
+    .airpods-description {
         font-size: 19px;
     }
 
-    .btn,
-    .btn1 {
+    .btn-gifts,
+    .btn-iphone,
+    .btn-iphone1,
+    .btn-airpods,
+    .btn-airpods1 {
         font-size: 15px;
         padding: 10px 18px;
     }
@@ -363,5 +502,11 @@ body {
 
     .iphone-icon {
         width: 300px;
+        margin-top: -10px;
+    }
+
+    .airpods-icon {
+        width: 340px;
+        margin-top: -30px;
     }
 }
